@@ -18,7 +18,8 @@ Captain's Log is a daily journaling application.
 - Users can edit and delete notes that they have created
 
 ## ## [Database Schema]()
-![database schema](https://user-images.githubusercontent.com/24822233/115945433-d242cc80-a489-11eb-91a8-e02c6dea4b69.PNG)
+![database schema](https://user-images.githubusercontent.com/24822233/115945634-95c3a080-a48a-11eb-955b-3f848545d887.PNG)
+
 
 ## ## [Backend Routes]
 
