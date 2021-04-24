@@ -28,4 +28,4 @@ Captain's Log is a daily journaling application.
 [user stories and acceptance criteria]: ./user-stories
 [database schema]: ./database-schema
 [frontend routes]: ./frontend-routes
-[api documentation]: ./api-documentation
+[backend routes]: ./backend-routes
