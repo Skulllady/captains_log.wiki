@@ -13,7 +13,8 @@ Captain's Log is a daily journaling application.
 
 ## ## [User Stories]
 - Users can create a notebook
-- Users can edit and delete a notebook that they have created
+- Users can edit the name of a notebook that they have created
+- Users can delete a notebook that they have created
 - Users can create multiple notes for each notebook
 - Users can edit and delete notes that they have created
 
