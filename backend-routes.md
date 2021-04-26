@@ -14,8 +14,8 @@
  - `DELETE api/notebooks/:id`=> This will allow the logged-in user to move a notebook along with all its notes to trash *Will implement trash feature if time permits!
 
 ### ## Tags
- - `POST api/tags` This allows us to create a tag on a notebook.
- - `DELETE api/tags/:id` This allows us to delete an existing tag on notebook.
+ - `POST api/tags` This allows us to create a tag on a note.
+ - `DELETE api/tags/:id` This allows us to delete an existing tag on note.
 
 
 ***
