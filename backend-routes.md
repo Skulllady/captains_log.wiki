@@ -5,6 +5,11 @@
  - `GET api/notebooks/:id/notes/:id`=> Returns a JSON object with the specific note that the logged-in user has selected
  - `PATCH api/notebooks/:id/notes/:id`=> This allows the logged-in user to edit a selected note
  - `POST api/notebooks/:id/notes`=> This will allow the logged-in user to create a note in a specific notebook
+
+
+
+WORK_IN_PROGRESS ROUTES
+### ## Notes
  - `DELETE api/notebooks/:id/notes/:id`=> This will allow the logged-in user to move a note from a specific notebook to trash *Will implement trash feature if time permits!*
 
 ### ## Notebooks
